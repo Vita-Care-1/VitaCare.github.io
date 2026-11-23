@@ -6,14 +6,17 @@
 */
 :root {
   --azul: #70bced;
-    --azul-oscuro: #286c9b;
-    --verde: #9ae1c1;
-    --fondo: #f4f9f5;
-    --blanco: #fff;
-    --texto: #1c3439;
-  --secundario: #667980;
-  --borde: #d9e9e6;
-  --sombra: 0 20px 54px rgba(24, 77, 79, .07);
+  --azul-oscuro: #176eaa;
+  --azul-pálido: #d9efff;
+  --verde: #9ae1c1;
+  --verde-oscuro: #176a55;
+  --verde-pálido: #ddf6e9;
+  --fondo: #eef7f8;
+  --blanco: #fff;
+  --texto: #17353e;
+  --secundario: #46646b;
+  --borde: #bcdedb;
+  --sombra: 0 18px 42px rgba(16, 75, 96, .14);
   --curva: 22px;
 }
 * { box-sizing: border-box; }
@@ -37,14 +40,14 @@ p { color: var(--secundario); }
 .muted { color: var(--secundario); }
 
 /* Identidad y navegación */
-.announcement { background: #184e63; color: #fff; padding: 7px 20px; text-align: center; font-size: .76rem; letter-spacing: .05em; }
+.announcement { background: #0a4c69; color: #fff; padding: 7px 20px; text-align: center; font-size: .76rem; letter-spacing: .05em; }
 .announcement span { color: var(--verde); margin-left: 8px; font-weight: 800; }
 .site-header { position: sticky; top: 0; z-index: 50; border-bottom: 1px solid rgba(116,172,166,.2); background: rgba(255,255,255,.96); backdrop-filter: blur(14px); }
 .navbar { width: min(1250px, calc(100% - 44px)); margin: auto; min-height: 82px; display: flex; align-items: center; gap: 28px; }
 .brand-container { flex-shrink: 0; display: inline-flex; align-items: center; gap: 10px; }
 .brand-logo { width: 50px; height: 50px; object-fit: cover; border-radius: 14px; box-shadow: 0 3px 16px rgba(59,127,133,.12); }
 .brand-name { font-size: 1.42rem; font-weight: 900; color: var(--azul-oscuro); letter-spacing: -.065em; }
-.brand-name span { color: #4bbaa0; }
+.brand-name span { color: #21aa8d; }
 .nav-links { display: flex; align-items: center; flex: 1; justify-content: center; list-style: none; margin: 0; padding: 0; gap: 9px; }
 .nav-links > li > a, .dropdown-title > a { display: inline-flex; align-items: center; min-height: 40px; padding: 7px 12px; border-radius: 10px; color: #415b61; font-size: .91rem; font-weight: 650; white-space: nowrap; }
 .nav-links a:hover, .nav-links a.active { color: var(--azul-oscuro); background: #e8f5ff; }
@@ -75,7 +78,7 @@ p { color: var(--secundario); }
 .home-hero { background: radial-gradient(circle at 69% 50%, #dbf5eb 0, transparent 47%), linear-gradient(128deg,#f5fbff 0%,#effbf4 100%); overflow: hidden; border-bottom: 1px solid var(--borde); }
 .home-hero-inner { min-height: 550px; display: grid; grid-template-columns: 1.04fr 1fr; gap: 55px; align-items: center; padding-block: 72px; }
 .home-copy h1 { margin-block: 18px 22px; max-width: 660px; }
-.home-copy h1 em { font-style: normal; color: #399e96; }
+.home-copy h1 em { font-style: normal; color: #138a77; }
 .home-copy > p { font-size: 1.1rem; max-width: 550px; line-height: 1.8; margin-bottom: 28px; }
 .eyebrow-dot { width: 8px; height: 8px; border-radius: 50%; background: #65cda9; box-shadow: 0 0 0 5px #dbf5e6; }
 .hero-benefits { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 9px; }
@@ -334,8 +337,8 @@ input:focus, select:focus { border-color: var(--azul); box-shadow: 0 0 0 3px #df
 .footer-container { display: grid; grid-template-columns: 1.5fr repeat(3,1fr); gap: 35px; padding: 63px 0 46px; }
 .footer-container h3 { color: var(--verde); font-size: 1.6rem; }
 .footer-container h4 { color: white; font-size: .93rem; margin-bottom: 19px; }
-.footer-container p { color: #a8c4c9; max-width: 330px; font-size: .85rem; }
-.footer-container a { display: block; margin-bottom: 9px; font-size: .85rem; color: #b9d2d6; }
+.footer-container p { color: #d1e6e8; max-width: 330px; font-size: .85rem; }
+.footer-container a { display: block; margin-bottom: 9px; font-size: .85rem; color: #e4f0f0; }
 .footer-container a:hover { color: var(--verde); }
 .footer-bottom { border-top: 1px solid #36565e; padding: 19px 0; color: #9ebdc4; display: flex; justify-content: space-between; gap: 14px; font-size: .76rem; }
 @media (max-width: 1090px) {
@@ -431,7 +434,7 @@ body[data-page="index"] .home-link h3 { font-size: 1.4rem; }
 .sexual-hero { padding: 86px 0 94px; overflow: hidden; background: radial-gradient(circle at 81% 26%,#d5f4e7,transparent 41%),linear-gradient(116deg,#eef8ff 0%,#ecfaf2 100%); border-bottom: 1px solid #cfe9e7; }
 .sexual-hero-layout { display: grid; grid-template-columns: 1fr .85fr; align-items: center; gap: clamp(40px,6vw,94px); }
 .sexual-intro-copy h1 { max-width: 720px; margin: 18px 0 24px; font-size: clamp(2.6rem,5.2vw,5.25rem); line-height: 1.08; }
-.sexual-intro-copy h1 em { font-style: normal; color: #309e90; }
+.sexual-intro-copy h1 em { font-style: normal; color: #138a77; }
 .sexual-intro-copy p { max-width: 590px; line-height: 1.85; font-size: 1.05rem; }
 .sexual-hero-art { position: relative; min-height: 410px; display: grid; place-items: center; isolation: isolate; }
 .sexual-orbit { position: absolute; inset: 8% 0; border: 1px solid #b6dfe0; border-radius: 47% 53% 43% 57%; transform: rotate(-17deg); z-index: -1; box-shadow: 0 0 0 34px rgba(112,188,237,.04), 0 0 0 68px rgba(154,225,193,.075); }
@@ -508,4 +511,186 @@ body[data-page="salud-sexual-productos"] .product-price-pending { font-size: .85
   .sexual-faq details { padding: 0 16px; }
   .sexual-highlight-section { padding: 46px 0; }
   .sexual-catalog-advice { flex-direction: column; gap: 10px; }
+}
+
+
+/* ============================================================
+   VITACARE · CONTRASTE Y COLOR
+   Azul cielo + verde menta del logotipo, con tonos más definidos.
+   Esta capa mejora la legibilidad sin cambiar la estructura HTML.
+   ============================================================ */
+body {
+  background: #eef7f8;
+  color: #17353e;
+}
+p, .muted { color: #44636c; }
+h1, h2, h3, h4 { color: #173844; }
+.eyebrow { color: #136c9b; }
+.text-link, .breadcrumbs a { color: #0969a6; }
+
+/* Menú con contraste; identifica claramente dónde estás. */
+.site-header {
+  background: #ffffff;
+  border-bottom: 2px solid #b9e0df;
+  box-shadow: 0 5px 19px rgba(9, 69, 83, .09);
+}
+.brand-name { color: #127bb5; }
+.nav-links > li > a, .dropdown-title > a { color: #254e59; }
+.nav-links a:hover, .nav-links a.active {
+  color: #075c95;
+  background: #d8efff;
+}
+.dropdown-menu { border-color: #a8d5d5; box-shadow: 0 16px 34px rgba(18, 86, 96, .18); }
+
+/* Botones: colores protagonistas del logo, texto siempre legible. */
+.btn-blue {
+  background: linear-gradient(125deg, #48b7f2, #7bd4ff);
+  color: #073b5a;
+  border-color: #25a0e5;
+  box-shadow: 0 5px 16px rgba(19, 120, 182, .18);
+}
+.btn-blue:hover:not(:disabled) {
+  background: linear-gradient(125deg, #28a5ed, #61ccff);
+  box-shadow: 0 11px 24px rgba(16, 105, 175, .26);
+}
+.btn-green {
+  background: linear-gradient(125deg, #45d5a5, #94eec4);
+  color: #0b473b;
+  border-color: #24b18c;
+  box-shadow: 0 5px 16px rgba(11, 126, 95, .14);
+}
+.btn-green:hover:not(:disabled) {
+  background: linear-gradient(125deg, #2dc99a, #78e8b5);
+  box-shadow: 0 11px 24px rgba(13, 116, 93, .22);
+}
+.btn-outline {
+  background: #fff;
+  border-color: #81c1d0;
+  color: #075d92;
+}
+.btn-outline:hover:not(:disabled) { background: #dff3ff; }
+
+/* Portada: fondos más visibles y tarjetas con personalidad. */
+.home-hero {
+  background:
+    radial-gradient(circle at 82% 27%, rgba(70, 212, 160, .31), transparent 45%),
+    linear-gradient(120deg, #d9efff 0%, #dff5ef 67%, #c9efdf 100%);
+  border-bottom: 2px solid #9ccfce;
+}
+.home-copy > p { color: #365e6c; }
+.hero-benefits span { color: #285c65; border-color: #25b895; }
+.eyebrow-dot { background: #19ab86; box-shadow: 0 0 0 5px #b6eed6; }
+.logo-frame {
+  border: 2px solid #b0e2db;
+  box-shadow: 0 25px 60px rgba(20, 96, 105, .21);
+}
+.art-label { color: #176a87; border-color: #91cfda; }
+.home-link {
+  border: 1px solid #a9d6df;
+  border-top: 5px solid #2ba6e3;
+  box-shadow: 0 10px 29px rgba(18, 87, 108, .11);
+}
+.home-link:nth-child(2) {
+  background: #d6f5e7;
+  border-top-color: #30b98d;
+}
+.home-link:nth-child(3) {
+  background: #d6efff;
+  border-top-color: #278fc9;
+}
+body[data-page="index"] .home-link:nth-child(4) {
+  background: #e2f5ec;
+  border-top-color: #36b6a0;
+}
+.home-link h3 { color: #174c5d; }
+.home-link p { color: #375f6c; }
+.home-link-number { color: #126e97; }
+.link-arrow {
+  background: #ffffff;
+  border-color: #74c8e4;
+  color: #0868a2;
+}
+.home-link:hover {
+  border-color: #46b0db;
+  box-shadow: 0 17px 37px rgba(19, 91, 114, .18);
+}
+
+/* Encabezados de cada página. */
+.page-intro, .sexual-catalog-intro {
+  background: linear-gradient(115deg, #d5edff 0%, #e0f6eb 57%, #c8eee5 100%);
+  border-bottom: 2px solid #9ccfcd;
+}
+.page-intro p { color: #3c6875; }
+.page-intro::after { border-color: rgba(23, 126, 145, .3); }
+
+/* Catálogos y fichas de producto. */
+.product-card, .featured-product, .info-panel,
+.checkout-products, .checkout-summary,
+.auth-panel, .planner-form-panel, .today-panel,
+.value-card, .solution-card, .sexual-topic, .sexual-resource {
+  border-color: #b3d8d6;
+  box-shadow: 0 8px 23px rgba(12, 77, 89, .085);
+}
+.product-card:hover {
+  border-color: #4aafca;
+  box-shadow: 0 18px 35px rgba(20, 104, 118, .17);
+}
+.product-image {
+  background: linear-gradient(125deg, #e2f6ec, #dcedff);
+  border-bottom-color: #b8dddf;
+}
+.image-hint { color: #426b76; border-color: #90bec6; }
+.category-label { color: #0b654f; background: #c9f0dd; }
+.product-desc { color: #45646b; }
+.product-price, .featured-price { color: #126389; }
+.product-footer { border-top-color: #cfdfdf; }
+.category-link-card { background: #d7efff; border-color: #9fcee2; }
+.category-link-card:nth-child(3) { background: #dcf5e6; border-color: #99d7bd; }
+.gallery-stage {
+  background: radial-gradient(circle at 48% 35%, #c8f2e5, #cfeaff 76%);
+  border-color: #a7d7d6;
+}
+.view-thumb { border-color: #adcbce; color: #275969; }
+.view-thumb.selected { background: #d4eeff; border-color: #3faee8; color: #0c669c; }
+
+/* Recordatorios, carrito y estado de controles. */
+.day-choice input:checked + span,
+.day-card.today-card { background: #d4f3e3; border-color: #6fc8a3; color: #1c684d; }
+.next-dose { background: #dbefff; border-color: #a3d4ed; }
+.dose-progress { background: #d3f1e0; color: #185c4d; }
+.cart-item-picture { background: #dceefa; border-color: #a8d1dc; }
+.summary-total { color: #155777; }
+.ticket-paper { border-color: #a6d2d8; }
+input:focus, select:focus { border-color: #249ad4; box-shadow: 0 0 0 3px #d2eeff; }
+
+/* Educación sexual y secciones informativas: contraste sin estridencia. */
+.sexual-hero {
+  background: radial-gradient(circle at 81% 26%,#bcecd7,transparent 43%),
+              linear-gradient(116deg,#d9efff,#d8f5e6);
+  border-bottom: 2px solid #9acfd0;
+}
+.sexual-art-card { border-color: #a6d9cf; box-shadow: 0 22px 45px rgba(22, 102, 114, .19); }
+.sexual-art-card strong { color: #1b607a; }
+.sexual-art-card strong span { color: #1a9d80; }
+.sexual-topic:nth-child(2) { background: #def5e6; }
+.sexual-topic:nth-child(3) { background: #e0f1ff; }
+.sexual-topic-index { color: #147ca4; }
+.sexual-highlight-section { background: #d5f1e4; border-color: #9bd8c3; }
+.sexual-facts > div { border-color: #a2d9cb; background: #f8fffc; }
+.sexual-resource > span { color: #086999; background: #d4efff; }
+.sexual-bottom-cta, .sexual-catalog-cta {
+  background: linear-gradient(115deg, #d9eeff, #d8f4e1);
+  border-color: #a6d6cf;
+}
+.story-main { background: #d7edff; border-color: #a2cfe5; }
+.brand-statement { background: linear-gradient(115deg,#d1f1dd,#cceaff); }
+.solution-card:nth-child(2) { background: #ddf4e7; }
+
+/* Pie de página más definido; se mantiene el tono azul profundo. */
+.site-footer { background: #0c485d; }
+.footer-container h3 { color: #90f0c5; }
+.footer-container p, .footer-container a { color: #e0f2f1; }
+.footer-bottom { color: #c4e5e8; border-top-color: #367487; }
+@media (prefers-reduced-motion: reduce) {
+  .home-link, .product-card, .btn, .sexual-topic { transition: none; }
 }
