@@ -6,14 +6,11 @@
 */
 :root {
   --azul: #70bced;
-  --azul-oscuro: #286c9b;
-  --azul-pálido: #e7f5ff;
-  --verde: #9ae1c1;
-  --verde-oscuro: #236a56;
-  --verde-pálido: #ebf8f1;
-  --fondo: #f4f9f5;
-  --blanco: #fff;
-  --texto: #1c3439;
+    --azul-oscuro: #286c9b;
+    --verde: #9ae1c1;
+    --fondo: #f4f9f5;
+    --blanco: #fff;
+    --texto: #1c3439;
   --secundario: #667980;
   --borde: #d9e9e6;
   --sombra: 0 20px 54px rgba(24, 77, 79, .07);
